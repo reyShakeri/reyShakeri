@@ -1,20 +1,20 @@
-- 👋 Hi, I’m @reyShakeri
-I'm a third-year Electrical Engineering student at Alzahra University, passionate about coding, embedded systems, and computer engineering.
+👋 Hi, I'm **Reyhaneh Shakeri** (@reyShakeri), an Electrical and Electronics Engineering graduate from Alzahra University, interested in software development, embedded systems, and automation & control.
 
-💻 Currently learning:  
-- Advanced Programming (Java, Dart, Flutter)  
-- Data Structures & Algorithms  
-- Artificial Intelligence (soon 🤖)
+💻 **Areas of Interest:**
+- Embedded Systems & Microcontrollers
+- Automation & Control Systems
+- Artificial Intelligence & Natural Language Processing
+- Mobile App Development
 
-⚡ Fun facts:  
-- I enjoy designing UI in Figma  
-- I’m planning to study CS  
+⚡ **Technologies & Tools:**
+- C, Python, Java
+- Dart & Flutter
+- STM32 & Verilog
+- Git & Figma
 
-📚 Languages I'm exploring:  
-- Java, C, Dart, Assembly  
-- Planning to learn Python & C++
+🚀 **Currently exploring:** 
+- Advanced software development
+- AI and NLP applications
+- Embedded systems and control engineering
 
-<!---
-reyShakeri/reyShakeri is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+✨ Always curious, always learning, and excited to build things that bring ideas to life!
